@@ -1,0 +1,21 @@
+
+
+
+
+fullstack-rating-app/
+│── backend/ (Express + MySQL)
+│   ├── src/
+│   │   ├── config/        # DB + JWT Config
+│   │   ├── middleware/    # Auth Middleware
+│   │   ├── models/        # Sequelize Models
+│   │   ├── routes/        # Routes
+│   │   ├── controllers/   # Controllers
+│   │   ├── utils/         # Helpers
+│   │   └── server.js
+│── frontend/ (React)
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/      # API calls
+│   │   ├── App.js
+│   │   └── index.js
